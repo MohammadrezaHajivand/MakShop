@@ -1,0 +1,11 @@
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\bin\Debug\net9.0\MakShop.Domain.Core.deps.json
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\bin\Debug\net9.0\MakShop.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\bin\Debug\net9.0\MakShop.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\refint\MakShop.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\MakShop.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Core\obj\Debug\net9.0\ref\MakShop.Domain.Core.dll

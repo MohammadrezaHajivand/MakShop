@@ -1,0 +1,53 @@
+﻿@model CartViewModel
+
+@{
+    ViewData["Title"] = "سبد خرید";
+}
+
+<h2>سبد خرید</h2>
+
+@if (!Model.Items.Any())
+{
+    <p>سبد خرید شما خالی است.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>تصویر</th>
+                <th>محصول</th>
+                <th>تعداد</th>
+                <th>قیمت واحد</th>
+                <th>جمع کل</th>
+                <th>عملیات</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Items)
+            {
+                <tr>
+                    <td><img src="@item.ImageUrl" alt="@item.ProductTitle" style="width:80px;" /></td>
+                    <td>@item.ProductTitle</td>
+                    <td>@item.Quantity</td>
+                    <td>@item.UnitPrice.ToString("N0") تومان</td>
+                    <td>@item.TotalPrice.ToString("N0") تومان</td>
+                    <td>
+                        <form asp-action="RemoveFromCart" method="post">
+                            <input type="hidden" name="userId" value="@Model.UserId" />
+                            <input type="hidden" name="productId" value="@item.ProductId" />
+                            <button type="submit" class="btn btn-danger btn-sm">حذف</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4>مجموع کل: @Model.GrandTotal.ToString("N0") تومان</h4>
+
+    <form asp-action="ClearCart" method="post">
+        <input type="hidden" name="userId" value="@Model.UserId" />
+        <button type="submit" class="btn btn-warning">پاک کردن سبد خرید</button>
+    </form>
+}

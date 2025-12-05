@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MakShop.Domain.Core\MakShop.Domain.Core.csproj" />
+    <ProjectReference Include="..\MakShop.Domain.Service.Servoce\MakShop.Domain.Service.Servoce.csproj" />
+  </ItemGroup>
+
+</Project>

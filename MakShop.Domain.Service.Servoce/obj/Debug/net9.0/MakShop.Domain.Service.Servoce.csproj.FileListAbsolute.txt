@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\bin\Debug\net9.0\MakShop.Domain.Service.Servoce.deps.json
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\bin\Debug\net9.0\MakShop.Domain.Service.Servoce.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\bin\Debug\net9.0\MakShop.Domain.Service.Servoce.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\bin\Debug\net9.0\MakShop.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\bin\Debug\net9.0\MakShop.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop..8C9CF954.Up2Date
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\refint\MakShop.Domain.Service.Servoce.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\MakShop.Domain.Service.Servoce.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Domain.Service.Servoce\obj\Debug\net9.0\ref\MakShop.Domain.Service.Servoce.dll

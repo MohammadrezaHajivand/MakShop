@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MakShop.Application.AppService/1.0.0": {
+        "dependencies": {
+          "MakShop.Domain.Core": "1.0.0",
+          "MakShop.Domain.Service.Servoce": "1.0.0"
+        },
+        "runtime": {
+          "MakShop.Application.AppService.dll": {}
+        }
+      },
+      "MakShop.Domain.Core/1.0.0": {
+        "runtime": {
+          "MakShop.Domain.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "MakShop.Domain.Service.Servoce/1.0.0": {
+        "dependencies": {
+          "MakShop.Domain.Core": "1.0.0"
+        },
+        "runtime": {
+          "MakShop.Domain.Service.Servoce.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MakShop.Application.AppService/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MakShop.Domain.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MakShop.Domain.Service.Servoce/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Application.AppService.deps.json
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Application.AppService.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Domain.Service.Servoce.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\bin\Debug\net9.0\MakShop.Domain.Service.Servoce.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop..74465606.Up2Date
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\refint\MakShop.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\MakShop.Application.AppService.pdb
+C:\Users\Lenovo\Desktop\c#\hw22\MakShop\MakShop.Application.AppService\obj\Debug\net9.0\ref\MakShop.Application.AppService.dll

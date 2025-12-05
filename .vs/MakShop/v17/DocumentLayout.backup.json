@@ -1,0 +1,483 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\webapplication1\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C07AC4-2953-4CA5-81C6-DFDB35E76C8E}|MakShop.Application.AppService\\MakShop.Application.AppService.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.application.appservice\\authappservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C07AC4-2953-4CA5-81C6-DFDB35E76C8E}|MakShop.Application.AppService\\MakShop.Application.AppService.csproj|solutionrelative:makshop.application.appservice\\authappservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\appservice\\iauthappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\appservice\\iauthappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D39FC51-23DF-429B-B7A2-CD14CBC951F0}|MakShop.Domain.Service.Servoce\\MakShop.Domain.Service.Servoce.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.service.servoce\\userservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D39FC51-23DF-429B-B7A2-CD14CBC951F0}|MakShop.Domain.Service.Servoce\\MakShop.Domain.Service.Servoce.csproj|solutionrelative:makshop.domain.service.servoce\\userservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.infrastructure.efcore\\repository\\userrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|solutionrelative:makshop.infrastructure.efcore\\repository\\userrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\dto\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\dto\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\webapplication1\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\webapplication1\\controllers\\cartcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\cartcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\webapplication1\\models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\webapplication1\\models\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0F1C834-3B55-4BA1-928E-D4B6AC8401DB}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C07AC4-2953-4CA5-81C6-DFDB35E76C8E}|MakShop.Application.AppService\\MakShop.Application.AppService.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.application.appservice\\cartappservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C07AC4-2953-4CA5-81C6-DFDB35E76C8E}|MakShop.Application.AppService\\MakShop.Application.AppService.csproj|solutionrelative:makshop.application.appservice\\cartappservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\appservice\\icartappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\appservice\\icartappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\dto\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\dto\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D39FC51-23DF-429B-B7A2-CD14CBC951F0}|MakShop.Domain.Service.Servoce\\MakShop.Domain.Service.Servoce.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.service.servoce\\cartservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D39FC51-23DF-429B-B7A2-CD14CBC951F0}|MakShop.Domain.Service.Servoce\\MakShop.Domain.Service.Servoce.csproj|solutionrelative:makshop.domain.service.servoce\\cartservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\service\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\service\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.infrastructure.efcore\\repository\\cartrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|solutionrelative:makshop.infrastructure.efcore\\repository\\cartrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\contract\\repository\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\contract\\repository\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.infrastructure.efcore\\persistence\\shopdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|solutionrelative:makshop.infrastructure.efcore\\persistence\\shopdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.infrastructure.efcore\\congirations\\cartitemconfig .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|solutionrelative:makshop.infrastructure.efcore\\congirations\\cartitemconfig .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.infrastructure.efcore\\congirations\\cartconfig .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF6017B-7EB3-4789-9501-869A216D4DF0}|MakShop.Infrastructure.EFCore\\MakShop.Infrastructure.EFCore.csproj|solutionrelative:makshop.infrastructure.efcore\\congirations\\cartconfig .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw22\\makshop\\makshop.domain.core\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05D57382-5035-45E3-87AC-C0CBC6BE128B}|MakShop.Domain.Core\\MakShop.Domain.Core.csproj|solutionrelative:makshop.domain.core\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Controllers\\AuthController .cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\AuthController .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Controllers\\AuthController .cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\AuthController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:32:25.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthAppService .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Application.AppService\\AuthAppService .cs",
+              "RelativeDocumentMoniker": "MakShop.Application.AppService\\AuthAppService .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Application.AppService\\AuthAppService .cs",
+              "RelativeToolTip": "MakShop.Application.AppService\\AuthAppService .cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:30:25.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\AppService\\IAuthAppService.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\AppService\\IAuthAppService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\AppService\\IAuthAppService.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\AppService\\IAuthAppService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:29:55.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Service.Servoce\\UserService .cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Service.Servoce\\UserService .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Service.Servoce\\UserService .cs",
+              "RelativeToolTip": "MakShop.Domain.Service.Servoce\\UserService .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:28:57.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Service\\IUserService.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\Service\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Service\\IUserService.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\Service\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:28:21.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Repository\\UserRepository .cs",
+              "RelativeDocumentMoniker": "MakShop.Infrastructure.EFCore\\Repository\\UserRepository .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Repository\\UserRepository .cs",
+              "RelativeToolTip": "MakShop.Infrastructure.EFCore\\Repository\\UserRepository .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:27:32.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\Repository\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:26:58.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\Repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:25:51.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\LoginResultDto.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Dto\\LoginResultDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\LoginResultDto.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Dto\\LoginResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:25:12.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Dto\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\LoginRequestDto.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Dto\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:24:50.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T20:15:09.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Controllers\\CartController .cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\CartController .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Controllers\\CartController .cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\CartController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:12:22.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Models\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\CartItemViewModel.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Models\\CartItemViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\CartItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:11:33.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Models\\CartViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\CartViewModel.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\WebApplication1\\Models\\CartViewModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\CartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:11:08.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartAppService .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Application.AppService\\CartAppService .cs",
+              "RelativeDocumentMoniker": "MakShop.Application.AppService\\CartAppService .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Application.AppService\\CartAppService .cs",
+              "RelativeToolTip": "MakShop.Application.AppService\\CartAppService .cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:07:51.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICartAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\AppService\\ICartAppService.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\AppService\\ICartAppService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\AppService\\ICartAppService.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\AppService\\ICartAppService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:40:14.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartService .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Service.Servoce\\CartService .cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Service.Servoce\\CartService .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Service.Servoce\\CartService .cs",
+              "RelativeToolTip": "MakShop.Domain.Service.Servoce\\CartService .cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywCIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:38:23.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Service\\ICartService.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\Service\\ICartService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Service\\ICartService.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\Service\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:37:58.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartRepository .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Repository\\CartRepository .cs",
+              "RelativeDocumentMoniker": "MakShop.Infrastructure.EFCore\\Repository\\CartRepository .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Repository\\CartRepository .cs",
+              "RelativeToolTip": "MakShop.Infrastructure.EFCore\\Repository\\CartRepository .cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:36:49.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Contract\\Repository\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Contract\\Repository\\ICartRepository.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Contract\\Repository\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:35:51.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\CartDto.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Dto\\CartDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\CartDto.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Dto\\CartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:35:17.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Dto\\CartItemDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Dto\\CartItemDto.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Dto\\CartItemDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:35:00.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartItemConfig .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Congirations\\CartItemConfig .cs",
+              "RelativeDocumentMoniker": "MakShop.Infrastructure.EFCore\\Congirations\\CartItemConfig .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Congirations\\CartItemConfig .cs",
+              "RelativeToolTip": "MakShop.Infrastructure.EFCore\\Congirations\\CartItemConfig .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:28:22.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartConfig .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Congirations\\CartConfig .cs",
+              "RelativeDocumentMoniker": "MakShop.Infrastructure.EFCore\\Congirations\\CartConfig .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Congirations\\CartConfig .cs",
+              "RelativeToolTip": "MakShop.Infrastructure.EFCore\\Congirations\\CartConfig .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:27:45.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Entities\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Entities\\CartItem.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Entities\\CartItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:27:03.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "MakShop.Domain.Core\\Entities\\Cart.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Domain.Core\\Entities\\Cart.cs",
+              "RelativeToolTip": "MakShop.Domain.Core\\Entities\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T19:26:41.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShopDbContext .cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Persistence\\ShopDbContext .cs",
+              "RelativeDocumentMoniker": "MakShop.Infrastructure.EFCore\\Persistence\\ShopDbContext .cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw22\\MakShop\\MakShop.Infrastructure.EFCore\\Persistence\\ShopDbContext .cs",
+              "RelativeToolTip": "MakShop.Infrastructure.EFCore\\Persistence\\ShopDbContext .cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:09:33.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

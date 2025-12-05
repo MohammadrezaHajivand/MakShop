@@ -1,0 +1,26 @@
+body {
+    font-family: 'Vazir', sans-serif;
+    direction: rtl;
+    background-color: #f8f9fa;
+}
+
+a {
+    text-decoration: none;
+}
+
+.price {
+    font-size: 1.1rem;
+}
+
+.product-details h2 {
+    margin-top: 0.5rem;
+}
+
+.product-details .stock {
+    margin-bottom: 1rem;
+}
+
+footer {
+    font-size: 0.9rem;
+    color: #666;
+}
